@@ -1,0 +1,9 @@
+{
+  "plugin.name": "GitHub-first development assistant",
+  "plugin.description": "Search and evaluate existing open-source projects before writing new code, then reuse, fork, or build.",
+  "tool.search": "Search GitHub for projects to reuse or fork",
+  "tool.inspect": "Inspect one repository's metadata and README",
+  "tool.decide": "Record the reuse / fork / build decision",
+  "tool.config": "Read or update plugin configuration",
+  "tool.history": "List recent search and decision records"
+}
