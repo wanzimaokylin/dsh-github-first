@@ -1,0 +1,44 @@
+{
+  "name": "dsh-github-first",
+  "version": "1.0.0",
+  "description": "GitHub-first development assistant for DeepSeek Harness: before building anything technical, search and evaluate existing open-source projects, then reuse / fork / build from scratch with a recorded reason.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wanzimaokylin/dsh-github-first"
+  },
+  "homepage": "https://github.com/wanzimaokylin/dsh-github-first",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "github",
+    "reuse",
+    "open-source",
+    "search"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
