@@ -1,0 +1,6 @@
+# dsh-github-first 的 bundle patch：把一个 Host 行插进 profile 配置树。
+# 该行加载包入口 index.js（普通 Cordis 插件），只注册工具与一段系统提示词，
+# 没有 Client 半边，因此不需要 dsh.client 声明。
+- insert:
+    - id: dsh-github-first
+      name: 'dsh-github-first'
