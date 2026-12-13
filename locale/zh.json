@@ -1,0 +1,9 @@
+{
+  "plugin.name": "GitHub 优先开发助手",
+  "plugin.description": "开发前先检索 GitHub 现成项目，再决定复用、二次开发或自研。",
+  "tool.search": "检索 GitHub 上可复用或可二开的项目",
+  "tool.inspect": "查看单个仓库的元数据与 README",
+  "tool.decide": "记录本次「复用 / 二开 / 自研」决策",
+  "tool.config": "读取或修改插件配置",
+  "tool.history": "查看最近的搜索与决策记录"
+}
